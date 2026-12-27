@@ -17,6 +17,8 @@ According to the setup documentation, the OAuth token is stored locally with own
 
 Proposed retention: The operator intends to keep saved reports for up to 30 calendar days. [Before publication, establish and verify how reports and any copies are deleted or refreshed on time; do not describe this as automatic until implemented.]
 
+A weekly reminder is set to review reports aged 23 days or more. Deletion or refresh is manual and requires the operator's approval; the reminder alone does not ensure the 30-day target or remove copies.
+
 ## Sharing and deletion
 
 The script makes direct requests to Google APIs. The documented workflow uses Claude Code to run the pull command, which prints metrics. If Claude processes that output, it may be sent to the model provider (such as Anthropic) as part of the session.
