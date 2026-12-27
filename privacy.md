@@ -25,7 +25,7 @@ The script makes direct requests to Google APIs. The documented workflow uses Cl
 
 The operator reports no other intentional sharing of reports beyond the Claude workflow. [Confirm any backup or other copies before publication.]
 
-[Confirm any other sharing and provide complete deletion steps for tokens, reports, and backups before publication.]
+Proposed deletion process for review: Contact the operator below to request deletion. With approval, the operator would remove affected local reports, the OAuth token if requested, and copies under their control within seven days of the request, and use the available Claude controls for relevant session copies. Provider retention is subject to its own terms. [Verify the steps, copies and timing before publication.]
 
 Access can be revoked through [Google account permissions](https://myaccount.google.com/permissions). Revoking access does not itself delete local files.
 
