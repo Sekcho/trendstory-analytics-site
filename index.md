@@ -1,3 +1,6 @@
+---
+---
+
 # TrendStory Analytics
 
 > Draft for review — do not publish until the privacy and contact details are confirmed.
