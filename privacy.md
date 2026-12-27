@@ -15,6 +15,8 @@ The tool requests read-only YouTube and YouTube Analytics access. It uses this a
 
 According to the setup documentation, the OAuth token is stored locally with owner-only file permissions, and the save option writes metrics to a CSV in the project folder. [Confirm any other storage, backups, security measures and retention periods before publication.]
 
+The operator reports no copies of saved reports in cloud storage, backup disks, or other devices. Claude session records may contain output as described below.
+
 Proposed retention: The operator intends to keep saved reports for up to 30 calendar days. [Before publication, establish and verify how reports and any copies are deleted or refreshed on time; do not describe this as automatic until implemented.]
 
 A weekly reminder is set to review reports aged 23 days or more. Deletion or refresh is manual and requires the operator's approval; the reminder alone does not ensure the 30-day target or remove copies.
