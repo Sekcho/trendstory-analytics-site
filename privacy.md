@@ -20,6 +20,6 @@ Access can be revoked through [Google account permissions](https://myaccount.goo
 
 ## Contact
 
-[Provide the operator's name and a contact address approved for public use.]
+Seksak Choplod — [seksak.cho@gmail.com](mailto:seksak.cho@gmail.com)
 
 Google's handling of information is described in the [Google Privacy Policy](https://policies.google.com/privacy).
