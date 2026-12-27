@@ -10,11 +10,11 @@ The tool requests read-only YouTube and YouTube Analytics access. It uses this a
 
 ## Storage
 
-The project's documentation describes OAuth tokens stored locally and an option to save retrieved reports as local CSV files. [Confirm all storage locations, backups, security measures and retention periods before publication.]
+According to the setup documentation, the OAuth token is stored locally with owner-only file permissions, and the save option writes metrics to a CSV in the project folder. [Confirm any other storage, backups, security measures and retention periods before publication.]
 
 ## Sharing and deletion
 
-[Confirm whether any data is shared with other services or people, and provide complete deletion steps for tokens, reports and backups.]
+[Confirm whether reports or other data are shared with Claude/Anthropic or any other service or person, and provide complete deletion steps for tokens, reports and backups.]
 
 Access can be revoked through [Google account permissions](https://myaccount.google.com/permissions). Revoking access does not itself delete local files.
 
