@@ -17,7 +17,9 @@ According to the setup documentation, the OAuth token is stored locally with own
 
 ## Sharing and deletion
 
-[Confirm whether reports or other data are shared with Claude/Anthropic or any other service or person, and provide complete deletion steps for tokens, reports and backups.]
+The script makes direct requests to Google APIs. The documented workflow uses Claude Code to run the pull command, which prints metrics. If Claude processes that output, it may be sent to the model provider (such as Anthropic) as part of the session.
+
+[Confirm any other sharing and provide complete deletion steps for tokens, reports, and backups before publication.]
 
 Access can be revoked through [Google account permissions](https://myaccount.google.com/permissions). Revoking access does not itself delete local files.
 
