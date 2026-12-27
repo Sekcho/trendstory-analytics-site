@@ -19,6 +19,8 @@ The operator reports no copies of saved reports in cloud storage, backup disks, 
 
 Proposed retention: The operator intends to keep saved reports for up to 30 calendar days. [Before publication, establish and verify how reports and any copies are deleted or refreshed on time; do not describe this as automatic until implemented.]
 
+The 30-day target concerns locally saved reports, not Claude session data. Claude Code may store local transcripts and Anthropic may retain session data for longer, depending on account type and data settings. Anthropic's documentation describes a five-year retention period for consumer accounts that allow model improvement. The account used for this workflow and the handling of existing sessions should be verified before publication.
+
 A weekly reminder is set to review reports aged 23 days or more. Deletion or refresh is manual and requires the operator's approval; the reminder alone does not ensure the 30-day target or remove copies.
 
 ## Sharing and deletion
