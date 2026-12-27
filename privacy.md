@@ -1,3 +1,6 @@
+---
+---
+
 # Privacy Policy — TrendStory Analytics
 
 > DRAFT FOR REVIEW — Do not publish until the operator confirms the details marked below.
