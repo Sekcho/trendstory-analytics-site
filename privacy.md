@@ -3,7 +3,7 @@
 
 # Privacy Policy — TrendStory Analytics
 
-Draft for review — not yet published.
+Last updated: 27 December 2026
 
 TrendStory Analytics is a personal tool for the owner of the YouTube channel กระแสเล่าเป็นเรื่อง. With the owner's authorization, it uses YouTube API Services to read channel information and analytics reports to help review channel performance.
 
@@ -15,9 +15,9 @@ The tool requests read-only YouTube and YouTube Analytics access. It does not re
 
 The OAuth token is stored on the computer with owner-only file permissions. If the save option is used, metrics are appended to a CSV file in the project folder. The operator reports no copies of saved reports in cloud storage, backup disks, or other devices.
 
-The operator's target is to keep locally saved reports for about 30 days. A weekly reminder prompts review of reports aged 23 days or more. Deletion or refresh is manual and requires the operator's approval; the reminder does not itself delete data or ensure the target is met.
+Locally saved reports are kept only as long as the owner needs them for channel review and are deleted manually by the owner. There is no automatic deletion schedule.
 
-Claude Code may store session transcripts locally and Anthropic may retain session data separately. The local-report target does not determine Claude's retention. Anthropic's documented retention depends on account type and settings; for consumer accounts that allow model improvement, its documentation describes a five-year period.
+Claude Code may store session transcripts locally and Anthropic may retain session data separately. Local report handling does not determine Claude's retention. Anthropic's documented retention depends on account type and settings; for consumer accounts that allow model improvement, its documentation describes a five-year period.
 
 ## Sharing
 
