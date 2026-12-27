@@ -15,9 +15,13 @@ The tool requests read-only YouTube and YouTube Analytics access. It uses this a
 
 According to the setup documentation, the OAuth token is stored locally with owner-only file permissions, and the save option writes metrics to a CSV in the project folder. [Confirm any other storage, backups, security measures and retention periods before publication.]
 
+Proposed retention: The operator intends to keep saved reports for up to 30 calendar days. [Before publication, establish and verify how reports and any copies are deleted or refreshed on time; do not describe this as automatic until implemented.]
+
 ## Sharing and deletion
 
 The script makes direct requests to Google APIs. The documented workflow uses Claude Code to run the pull command, which prints metrics. If Claude processes that output, it may be sent to the model provider (such as Anthropic) as part of the session.
+
+The operator reports no other intentional sharing of reports beyond the Claude workflow. [Confirm any backup or other copies before publication.]
 
 [Confirm any other sharing and provide complete deletion steps for tokens, reports, and backups before publication.]
 
